@@ -1,0 +1,32 @@
+{
+  "name": "mark",
+  "version": "1.0.0",
+  "description": "A simple work logger",
+  "main": "dist/index.js",
+  "bin": {
+    "mark": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts"
+  },
+  "keywords": [
+    "worklog",
+    "worklogger",
+    "logs",
+    "cli-tool",
+    "cli-app",
+    "dev-tools"
+  ],
+  "author": "pagecoy",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "commander": "^15.0.0",
+    "tsx": "^4.22.4"
+  },
+  "devDependencies": {
+    "@types/node": "^26.0.1",
+    "typescript": "^6.0.3"
+  }
+}
